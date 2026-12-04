@@ -22,4 +22,8 @@ Requires Windows 10 (version 2004 or newer) or Windows 11.
 
 ## Bug reports
 
-Please report bugs in the [Issues](../../issues) tab.
+Please report bugs in the [Issues](../../issues) tab, or use **Report a bug** in Zapture's settings.
+
+## Privacy and terms
+
+Zapture works on your computer and sends no recordings or personal data to the developer. Read the [privacy notice](PRIVACY.md) and the [terms of use](TERMS.md).
