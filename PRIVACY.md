@@ -1,6 +1,6 @@
 # Privacy notice
 
-Last updated: 4 December 2026
+Last updated: 8 December 2026
 
 ## In short
 
@@ -8,7 +8,7 @@ Last updated: 4 December 2026
 - The developer receives no recordings and no personal data from Zapture. There are no accounts, no analytics, no tracking and no ads.
 - Zapture connects to the internet only for two things:
   - checking for and downloading updates (GitHub)
-  - downloading the speech model once, if you make subtitles (Hugging Face)
+  - downloading AI models once, if you make subtitles or turn on AI titles (Hugging Face)
 - If you turn on phone access, your phone gets your captures directly from your PC, only in your own Wi-Fi.
 
 ## Who is responsible
@@ -23,8 +23,9 @@ The following is processed only on your computer. It is never sent to the develo
 
 - **Captures:** recordings, screenshots and the replay buffer, which is kept in memory until you save it. This includes the sound of your microphone and of your computer.
 - **Library and settings:** names, favorites, tabs, subtitles and your settings, stored in `%APPDATA%\Zapture`.
-- **App names:** the name and icon of the app in front while you capture, used to name your captures and for "Microphone only in chosen apps". Zapture reads the list of open and installed apps only when you choose apps in Settings.
+- **App names:** the name and icon of the app in front while you capture, used to name your captures and to put them into the tabs of their apps. With "Microphone only when chosen apps are open" on, Zapture watches which apps are open. The list of installed apps is read when you choose apps and kept in `%APPDATA%\Zapture` for the next time.
 - **Subtitles:** Zapture creates them on your computer. Your audio is never uploaded.
+- **AI titles (off unless you turn them on):** Zapture listens to the speech and looks at pictures of a capture to write its title, all on your computer. Nothing is uploaded.
 - **Log file:** `zapture.log` in the same folder holds technical messages for troubleshooting. It stays on your computer unless you share it yourself.
 
 ## Internet connections
@@ -35,9 +36,9 @@ While Zapture runs, it asks GitHub whether a newer version exists. This happens 
 
 GitHub, Inc. (USA) receives the technical data every internet connection needs, such as your IP address. No data about you or your captures is sent. GitHub's privacy statement applies.
 
-**2. Speech model for subtitles**
+**2. AI models for subtitles and AI titles**
 
-The first time you create subtitles with a model, Zapture downloads that model from Hugging Face, Inc. (USA). Hugging Face receives your IP address and which model file is requested. Hugging Face's privacy policy applies.
+The first time you create subtitles with a model, Zapture downloads that model from Hugging Face, Inc. (USA). When you download the AI title models in Settings, they come from Hugging Face too. Hugging Face receives your IP address and which model file is requested. Hugging Face's privacy policy applies.
 
 **3. Bug reports**
 
@@ -57,7 +58,7 @@ With phone access on, Zapture on your PC shows your library to phones in the sam
 
 **Data abroad**
 
-GitHub and Hugging Face are companies in the USA and may process connection data there. The level of data protection in the USA may be lower than in Switzerland. To avoid these connections, turn off the automatic update check and do not create subtitles.
+GitHub and Hugging Face are companies in the USA and may process connection data there. The level of data protection in the USA may be lower than in Switzerland. To avoid these connections, turn off the automatic update check, do not create subtitles and do not download the AI title models.
 
 ## Recordings of other people
 
