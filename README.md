@@ -7,7 +7,8 @@ A screen recorder for Windows with instant replay, screenshots, a library and an
 - Screen recording with system audio and microphone
 - Instant replay: save the last seconds with one key
 - Screenshots
-- Library with favorites, tabs and search
+- Library with favorites, tabs, sections and search
+- AI titles for your captures, made on your computer (optional)
 - Editor: cut, crop, text and subtitles
 - Light and dark appearance
 - Updates in the app
