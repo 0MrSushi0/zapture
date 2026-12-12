@@ -5,6 +5,7 @@ A screen recorder for Windows with instant replay, screenshots, a library and an
 ## Features
 
 - Screen recording with system audio and microphone
+- Voice processing for the microphone: AI noise removal, room echo reduction, EQ, compressor and more, made on your computer
 - Instant replay: save the last seconds with one key
 - Screenshots
 - Library with favorites, tabs, sections and search
